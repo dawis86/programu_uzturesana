@@ -1,6 +1,4 @@
-# Mans mazais Bash skripts: file_manager.sh
-
-Sveiki! Šis ir Bash skripts, kas palīdz pārvaldīt mapes.
+Bash skripts - mapju pārvaldībai
 
 ### Ko skripts dara:
 
